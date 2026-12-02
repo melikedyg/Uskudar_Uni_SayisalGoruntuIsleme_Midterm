@@ -1,0 +1,7 @@
+Yöntem,Blok,MAE,Bias
+Baseline,T1,5.8,-5.8
+Baseline,T2,4.0,-4.0
+Baseline,T3,6.6,-6.6
+Nihai pipeline,T1,8.2,-8.2
+Nihai pipeline,T2,9.0,-9.0
+Nihai pipeline,T3,15.2,-15.2

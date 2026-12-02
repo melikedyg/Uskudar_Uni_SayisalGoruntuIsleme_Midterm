@@ -1,0 +1,13 @@
+blok,gecis,delta_gercek,delta_baseline,delta_nihai,baseline_tutarsiz,nihai_tutarsiz
+T1,2→3,-1,1,1,evet,evet
+T1,3→4,0,-2,-3,evet,evet
+T1,4→5,0,-2,1,evet,
+T1,5→6,1,4,-1,evet,evet
+T2,18→19,1,8,-5,evet,evet
+T2,19→20,0,-7,5,evet,evet
+T2,20→21,-1,4,-2,evet,
+T2,21→22,0,-2,1,evet,
+T3,56→57,0,-1,4,,evet
+T3,57→58,0,3,0,evet,
+T3,58→59,0,-2,-1,evet,
+T3,59→60,0,1,0,,
