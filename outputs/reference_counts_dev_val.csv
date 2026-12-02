@@ -1,0 +1,16 @@
+split,frame_idx,reference_count,kontrol
+development,1,23,uyumlu
+development,11,23,uyumlu
+development,17,23,uyumlu
+development,22,24,uyumlu
+development,24,24,uyumlu
+development,27,24,uyumlu
+development,31,24,uyumlu
+development,72,21,uyumlu
+development,90,21,uyumlu
+development,91,20,uyumlu
+validation,44,24,uyumlu
+validation,52,21,uyumlu
+validation,61,21,uyumlu
+validation,64,21,uyumlu
+validation,83,20,uyumlu

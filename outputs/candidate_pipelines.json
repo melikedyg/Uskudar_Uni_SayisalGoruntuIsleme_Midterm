@@ -1,0 +1,77 @@
+{
+  "P-A": {
+    "deney_id": "E37",
+    "islem_sirasi": [
+      "yoğunluk",
+      "filtre",
+      "segmentasyon",
+      "morfoloji",
+      "watershed",
+      "sayım"
+    ],
+    "ozet": "CLAHE (clip 2.0, 8×8) → Median 3×3 → Otsu → Yok → CCL (min alan=50)",
+    "settings": {
+      "intensity": "clahe",
+      "clahe_clip": 2.0,
+      "filter": "median",
+      "filter_size": 3,
+      "segmentation": "otsu",
+      "threshold_value": null,
+      "block_size": null,
+      "constant_c": null,
+      "morphology": [],
+      "watershed_min_distance": null,
+      "min_area": 50
+    }
+  },
+  "P-B": {
+    "deney_id": "E38",
+    "islem_sirasi": [
+      "yoğunluk",
+      "filtre",
+      "segmentasyon",
+      "morfoloji",
+      "watershed",
+      "sayım"
+    ],
+    "ozet": "CLAHE (clip 2.0, 8×8) → Median 3×3 → Sabit eşik (T=40) → Yok → CCL (min alan=50)",
+    "settings": {
+      "intensity": "clahe",
+      "clahe_clip": 2.0,
+      "filter": "median",
+      "filter_size": 3,
+      "segmentation": "fixed",
+      "threshold_value": 40,
+      "block_size": null,
+      "constant_c": null,
+      "morphology": [],
+      "watershed_min_distance": null,
+      "min_area": 50
+    }
+  },
+  "P-C": {
+    "deney_id": "E39",
+    "islem_sirasi": [
+      "yoğunluk",
+      "filtre",
+      "segmentasyon",
+      "morfoloji",
+      "watershed",
+      "sayım"
+    ],
+    "ozet": "CLAHE (clip 2.0, 8×8) → Median 3×3 → Adaptif (blok 151, C=-5) → Yok → CCL (min alan=50)",
+    "settings": {
+      "intensity": "clahe",
+      "clahe_clip": 2.0,
+      "filter": "median",
+      "filter_size": 3,
+      "segmentation": "adaptive",
+      "threshold_value": null,
+      "block_size": 151,
+      "constant_c": -5,
+      "morphology": [],
+      "watershed_min_distance": null,
+      "min_area": 50
+    }
+  }
+}

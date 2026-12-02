@@ -1,0 +1,11 @@
+{
+  "baseline": "E01",
+  "yogunluk": "E04",
+  "filtre": "E08",
+  "segmentasyon": "E16",
+  "en_iyi_otsu": "E08",
+  "en_iyi_sabit_esik": "E16",
+  "en_iyi_adaptif": "E22",
+  "morfoloji": "E16",
+  "nesne_ayirma": "E16"
+}

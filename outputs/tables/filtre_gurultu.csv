@@ -1,0 +1,7 @@
+deney_id,filtre,gurultu_immerkaer,otsu_esigi,tahmin,referans
+E04,Yok,4.033,42.0,23,23
+E06,Gaussian 3×3,0.392,40.0,20,23
+E07,Gaussian 5×5,0.296,40.0,22,23
+E08,Median 3×3,1.011,39.0,20,23
+E09,Median 5×5,0.557,39.0,19,23
+E10,Keskinleştirme 3×3,22.244,58.0,34,23

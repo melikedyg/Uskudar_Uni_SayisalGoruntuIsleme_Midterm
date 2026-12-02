@@ -1,0 +1,78 @@
+{
+  "seed": 14031,
+  "olusturma_zamani": "2026-12-02T15:42:49",
+  "nihai_pipeline": "P-B",
+  "nihai_pipeline_ozeti": "CLAHE (clip 2.0, 8×8) → Median 3×3 → Sabit eşik (T=40) → Yok → CCL (min alan=50)",
+  "final_settings": {
+    "intensity": "clahe",
+    "clahe_clip": 2.0,
+    "filter": "median",
+    "filter_size": 3,
+    "segmentation": "fixed",
+    "threshold_value": 40,
+    "block_size": null,
+    "constant_c": null,
+    "morphology": [],
+    "watershed_min_distance": null,
+    "min_area": 50
+  },
+  "baseline_settings": {
+    "intensity": "original",
+    "clahe_clip": null,
+    "filter": "none",
+    "filter_size": null,
+    "segmentation": "otsu",
+    "threshold_value": null,
+    "block_size": null,
+    "constant_c": null,
+    "morphology": [],
+    "watershed_min_distance": null,
+    "min_area": 50
+  },
+  "dogrulama_sonuclari": [
+    {
+      "Pipeline": "P-B",
+      "Segmentasyon": "Sabit eşik (T=40)",
+      "Validation MAE": 2.8,
+      "Validation RMSE": 3.406,
+      "Bias": -2.8,
+      "Doğru sayım": 0.2,
+      "Ortalama süre (ms)": 147.6,
+      "Adım sayısı": 3,
+      "Seçim": "Seçildi"
+    },
+    {
+      "Pipeline": "P-A",
+      "Segmentasyon": "Otsu",
+      "Validation MAE": 3.4,
+      "Validation RMSE": 3.873,
+      "Bias": -3.4,
+      "Doğru sayım": 0.2,
+      "Ortalama süre (ms)": 118.4,
+      "Adım sayısı": 3,
+      "Seçim": ""
+    },
+    {
+      "Pipeline": "P-C",
+      "Segmentasyon": "Adaptif (blok 151, C=-5)",
+      "Validation MAE": 3.6,
+      "Validation RMSE": 4.05,
+      "Bias": 3.6,
+      "Doğru sayım": 0.0,
+      "Ortalama süre (ms)": 552.8,
+      "Adım sayısı": 3,
+      "Seçim": ""
+    }
+  ],
+  "asama_secimleri": {
+    "baseline": "E01",
+    "yogunluk": "E04",
+    "filtre": "E08",
+    "segmentasyon": "E16",
+    "en_iyi_otsu": "E08",
+    "en_iyi_sabit_esik": "E16",
+    "en_iyi_adaptif": "E22",
+    "morfoloji": "E16",
+    "nesne_ayirma": "E16"
+  }
+}

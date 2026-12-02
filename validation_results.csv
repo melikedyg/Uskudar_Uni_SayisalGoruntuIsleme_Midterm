@@ -1,0 +1,4 @@
+Pipeline,Segmentasyon,Validation MAE,Validation RMSE,Bias,Doğru sayım,Ortalama süre (ms),Adım sayısı,Seçim
+P-B,Sabit eşik (T=40),2.8,3.406,-2.8,0.2,109.1,3,Seçildi
+P-A,Otsu,3.4,3.873,-3.4,0.2,102.5,3,
+P-C,"Adaptif (blok 151, C=-5)",3.6,4.05,3.6,0.0,494.5,3,

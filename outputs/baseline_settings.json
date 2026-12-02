@@ -1,0 +1,13 @@
+{
+  "intensity": "original",
+  "clahe_clip": null,
+  "filter": "none",
+  "filter_size": null,
+  "segmentation": "otsu",
+  "threshold_value": null,
+  "block_size": null,
+  "constant_c": null,
+  "morphology": [],
+  "watershed_min_distance": null,
+  "min_area": 50
+}
