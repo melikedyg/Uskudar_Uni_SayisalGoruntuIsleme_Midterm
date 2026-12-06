@@ -6,7 +6,7 @@ segmentlenir ve sayılır; derin öğrenme veya önceden eğitilmiş model kulla
 
 ## Veri seti
 - Resmî indirme bağlantısı: https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DH-GOWT1.zip
-- Veri seti bu repository'de **yoktur** (Yönerge md. 18.5).
+- Veri seti bu repository'de **yoktur**.
 - İndirilen `Fluo-N2DH-GOWT1.zip` dosyası `data/zip/` klasörüne konur. Not defteri arşivi denetler ve `data/raw/` klasörüne açar; başka elle düzenleme gerekmez.
 
 ## Seed ve veri bölünmesi
